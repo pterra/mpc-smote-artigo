@@ -1,0 +1,24 @@
+# Dados e resultados gerados (não versionados)
+*.csv
+*.zip
+*.png
+*.pdf
+saida/
+incerteza_*/
+resultados_mpc/
+
+# Documentos
+*.docx
+*.doc
+~$*
+
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
